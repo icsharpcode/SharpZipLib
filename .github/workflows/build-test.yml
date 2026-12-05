@@ -73,7 +73,7 @@ jobs:
       
   CodeCov:
     name: Code Coverage
-    runs-on: windows-2019
+    runs-on: windows-latest
     env:
       DOTCOVER_VER: 2021.1.2
       DOTCOVER_PKG: jetbrains.dotcover.commandlinetools
